@@ -1,0 +1,7 @@
+service_account.json
+results.csv
+.env
+*.pyc
+__pycache__/
+.venv/
+env/

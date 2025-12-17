@@ -1,0 +1,6 @@
+pandas
+requests
+biopython
+gspread
+google-auth
+streamlit
